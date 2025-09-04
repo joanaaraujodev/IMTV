@@ -1,0 +1,205 @@
+.posterCard {
+  display: flex;
+  justify-content: space-around;
+  gap: 2rem;
+  color: white;
+  position: absolute;
+  top: 3.5rem;
+  left: 6rem;
+}
+
+.light .posterCard {
+  color: rgb(0, 0, 0);
+}
+
+.posterCard img {
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 22vw;
+}
+
+.posterCard__info {
+  display: flex;
+  align-items: start;
+  flex-direction: column;
+  margin-top: 2rem;
+}
+
+.posterCard__info__title {
+  font-size: 3rem;
+  margin-bottom: -0.2rem;
+}
+
+.posterCard__info__numbers {
+  display: flex;
+  gap: 1.5rem;
+  font-size: 1.2rem;
+}
+
+.posterCard__info__numbers__classification {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.posterCard__info__genres {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.posterCard__info__genre {
+  grid-row: 3;
+  padding: 0.2rem 1rem;
+  height: 100%;
+  max-height: 3rem;
+  width: 100%;
+  font-size: 1rem;
+  max-width: 7rem;
+  color: white;
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+.light .posterCard__info__genre {
+  background-color: rgba(8, 8, 8);
+}
+.posterCard__overview {
+  color: white;
+  margin-left: 6rem;
+  margin-top: 3rem;
+  width: 100%;
+  max-width: 60vw;
+}
+
+.light .posterCard__overview {
+  color: rgb(0, 0, 0);
+}
+
+.posterCard__overview__title {
+  font-size: 2rem;
+}
+
+.posterCard__info__credits {
+  display: flex;
+  justify-content: flex-start;
+  text-align: center;
+  gap: 1rem;
+  margin-top: 0.5rem;
+  width: 87vw;
+  overflow-x: auto;
+  overflow-y: hidden;
+  -ms-overflow-style: none;
+}
+
+.posterCard__info__credits__name1 {
+  font-size: 1.3rem;
+  margin-top: 1.5rem;
+}
+
+.posterCard__info__credits__name2 {
+  font-size: 1rem;
+  margin-top: -1.5rem;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.light .posterCard__info__credits__name2 {
+  color: rgba(0, 0, 0, 0.8);
+}
+
+.posterCard__info__credits__img {
+  width: 10vw;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  clip-path: circle(50% at 50% 50%);
+}
+
+.posterCard__morelikethis {
+  display: flex;
+  gap: 1rem;
+  width: 87vw;
+  overflow-x: auto;
+  overflow-y: hidden;
+  margin: 0 auto;
+}
+
+.posterCard__morelikethis__item {
+  width: 15vw;
+  transition: transform 0.3s ease;
+}
+
+.posterCard__morelikethis__item img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 6rem;
+}
+
+.posterCard__morelikethis__item:hover {
+  transform: rotate(-3deg);
+  z-index: 1;
+}
+
+.heart {
+  position: relative;
+  width: 15px;
+  height: 15px;
+  background: rgb(255, 255, 255);
+  transform: rotate(-45deg);
+  margin: 10px;
+}
+.light .heart {
+  background: rgb(59, 59, 59);
+}
+.heart::before,
+.heart::after {
+  content: "";
+  position: absolute;
+  width: 15px;
+  height: 15px;
+  background: rgb(255, 255, 255);
+  border-radius: 50%;
+  transition: transform 0.3s ease;
+}
+
+.light .heart::before,
+.light .heart::after {
+  background: rgb(59, 59, 59);
+}
+.heart::before {
+  top: -9px;
+  left: 0;
+}
+.heart::after {
+  left: 9px;
+  top: 0;
+}
+
+.heart.active,
+.heart.active::before,
+.heart.active::after {
+  background: red;
+}
+
+.heart:hover {
+  cursor: pointer;
+  filter: drop-shadow(0 0 8px rgba(255, 255, 255, 0.6));
+}
+
+.addtofavs {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: rgb(255, 255, 255);
+  position: absolute;
+  top: 2rem;
+  right: 3rem;
+  gap: 1rem;
+  font-size: 1rem;
+}
+
+.light .addtofavs {
+  color: rgb(59, 59, 59);
+  font-weight: 600;
+}
